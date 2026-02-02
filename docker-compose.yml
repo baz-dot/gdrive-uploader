@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  gdrive-uploader:
+    build: .
+    container_name: gdrive-uploader
+    volumes:
+      - ./config:/app/config
+      - /volume1/data:/data  # 修改为你的 NAS 数据目录
+    restart: unless-stopped
+    tty: true

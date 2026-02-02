@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python -c:*)",
+      "Bash(dir:*)",
+      "Bash(taskkill:*)",
+      "Bash(ssh root@8.220.245.4 \"yum update -y && yum install -y python3 python3-pip\")",
+      "Bash(ssh:*)",
+      "Bash(scp:*)",
+      "Bash(~/.ssh/config)"
+    ]
+  }
+}
